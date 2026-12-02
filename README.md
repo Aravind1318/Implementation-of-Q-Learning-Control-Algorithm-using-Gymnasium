@@ -414,30 +414,30 @@ env.close()
 
 ### Final Q-table:
 
-<img width="610" height="231" alt="image" src="https://github.com/user-attachments/assets/4f1ac5e7-7ee0-4bcb-9a07-d87d091a502c" />
+<img width="437" height="185" alt="image" src="https://github.com/user-attachments/assets/162b25bf-a59d-4180-8a13-047288aa7518" />
 
 
 
 
 ### Estimated State-Value Function:
 
-<img width="737" height="299" alt="image" src="https://github.com/user-attachments/assets/0348b8bb-625e-4a99-b3ed-2fe7c2258e3e" />
+<img width="507" height="236" alt="image" src="https://github.com/user-attachments/assets/801bb90c-12e2-452c-ab06-7b5a2f460f38" />
 
 
 
 ### Learned Policy:
 
-<img width="883" height="311" alt="image" src="https://github.com/user-attachments/assets/f15cc45e-0324-4cbd-935c-4f586fa62a4f" />
+<img width="558" height="265" alt="image" src="https://github.com/user-attachments/assets/7dadc5f5-1577-4358-81f8-4cc9e96ef32a" />
 
 
 ### Average reward over last 1000 episodes: ...
 
-<img width="562" height="49" alt="image" src="https://github.com/user-attachments/assets/7a0f7c88-0f9a-4009-b13b-095e28e0dd5e" />
+<img width="390" height="45" alt="image" src="https://github.com/user-attachments/assets/0f389092-bf65-421d-8970-0570bf67b5b7" />
 
 
 ### Plot Learning curve:
+<img width="756" height="545" alt="image" src="https://github.com/user-attachments/assets/92b38add-4fef-45d2-b55f-7ccc90c0f982" />
 
-<img width="1208" height="688" alt="image" src="https://github.com/user-attachments/assets/82997c9d-ab09-487a-9ef0-b3474fedc7f2" />
 
 
 
