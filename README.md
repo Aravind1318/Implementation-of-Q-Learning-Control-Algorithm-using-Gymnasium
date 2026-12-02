@@ -360,8 +360,8 @@ def print_value_summary(values, num_samples=10):
         )
 
 def print_policy_summary(policy, num_samples=10):
-    print("Chiiradeep R")
-    print("212224240028")
+    print("ARAVIND P")
+    print("212224240015")
     print("\nLearned Policy (first 10 states):")
     for s in range(num_samples):
         row, col, pass_idx, dest_idx = env.unwrapped.decode(s)
@@ -373,8 +373,8 @@ def print_policy_summary(policy, num_samples=10):
 # ------------------------------------------------
 # Output
 # ------------------------------------------------
-print("Chiiradeep R")
-print("212224240028")
+print("ARAVIND P")
+print("212224240015")
 print("\nFinal Q-table shape:", Q.shape)
 print("Sample Q-table rows (first 5 states):\n", np.round(Q[:5], 3))
 
@@ -396,8 +396,8 @@ moving_average = np.convolve(
 plt.figure(figsize=(8, 5))
 plt.plot(range(window - 1, num_episodes), moving_average, linewidth=2, label=f"{window}-Episode Moving Average")
 plt.axhline(y=8, linestyle="--", alpha=0.7, label="Near-Optimal (~8.0)")
-print("Chiiradeep R")
-print("212224240028")
+print("ARAVIND P")
+print("212224240015")
 plt.xlabel("Episode")
 plt.ylabel("Average Reward")
 plt.title("Q-Learning Curve - Taxi-v4")
